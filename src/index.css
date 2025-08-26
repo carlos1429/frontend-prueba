@@ -1,0 +1,11 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Simple container helpers */
+.card { @apply bg-white rounded-2xl shadow p-6; }
+.btn { @apply px-4 py-2 rounded-xl border font-medium hover:opacity-90; }
+.btn-primary { @apply bg-black text-white border-black; }
+.btn-outline { @apply border-gray-300; }
+.input { @apply p-2 border rounded-xl outline-none focus:ring-2 focus:ring-black; }
+body { @apply bg-gray-100; }
