@@ -6,7 +6,9 @@
   "scripts": {
     "dev": "npx vite",
     "mock": "node server.js",
-    "dev:all": "concurrently \"npm run mock\" \"npm run dev\""
+    "dev:all": "concurrently \"npm run mock\" \"npm run dev\"",
+     "build": "vite build",
+    "preview": "vite preview"
   },
   "dependencies": {
     "react": "^18.3.1",
